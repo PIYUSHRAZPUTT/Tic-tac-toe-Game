@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #422426;
+    height: 100vh;
+    text-align: center;
+}
+
+/* winner section */
+#winner {
+    height: 100px;
+    text-align: center;
+    color: wheat;
+    line-height: 80px;
+    font-size: 40px;
+}
+.hide{
+    display: none;
+}
+
+/* heading */
+h1 {
+    font-size: 50px;
+    color: #e5eef2;
+}
+
+/* container */
+.container {
+    margin: 15px auto;
+    height: 350px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* buttons */
+.box {
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    border: none;
+    font-size: 40px;
+    background-color: #4e7173;
+}
+
+.box:hover {
+    box-shadow: 0 0 2rem rgba(104, 120, 121, 0.3);
+    cursor: pointer;
+
+}
+
+/* reset button */
+#rbtn {
+    background-color: #5D4F3A;
+    font-size: 25px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    color: #e5eef2;
+}
+
+#rbtn:hover {
+    cursor: pointer;
+    box-shadow: 0 0 2rem rgba(134, 127, 127, 0.3);
+}
+
+@media screen and (max-width: 620px) {
+    #winner {
+        font-size: 30px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+}
