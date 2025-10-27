@@ -10,18 +10,18 @@ match the winning patters, that will win the game.
 2. CSS
 3. JavaScript
 
-##How to Run
+## How to run
 1. Clone this repo:
-   ```bash
+   ```git bash
    https://github.com/PIYUSHRAZPUTT/Tic-tac-toe-Game
 2. Open the project folder.
 3. Run index.html in your browser.
 
-##Author
+## Author
 **Piyush**
 -GitHub:
 [@PIYUSHRAZPUTT] (https://github.com/PIYUSHRAZPUTT) 
--LinkedIn: 
+-LinkedIn:
 [@Piyush Razputt] (https://www.linkedin.com/feed/)
 
 
